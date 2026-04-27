@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Собеседование на Python разработчика",
+    "content": "Типичные вопросы на собеседовании Python разработчика:\n\nТехнические вопросы:\n- Объясните разницу между списком и кортежем\n- Что такое GIL в Python?\n- Как работает garbage collection?\n- Объясните декораторы и их применение\n- Что такое контекстные менеджеры?\n- Как работает наследование в Python?\n- Объясните разницу между __init__ и __new__\n- Что такое метаклассы?\n\nПрактические задачи:\n- Написать функцию для проверки палиндрома\n- Реализовать singleton паттерн\n- Написать генератор для чтения больших файлов\n- Реализовать кэширование с помощью декоратора\n\nФреймворки:\n- Django vs Flask: когда что использовать\n- ORM и миграции в Django\n- Асинхронное программирование с asyncio\n- FastAPI для создания API",
+    "category": "interview_preparation",
+    "source": "python_interview_guide"
+  },
+  {
+    "title": "Зарплаты Python разработчиков 2025",
+    "content": "Актуальные зарплаты Python разработчиков в России (2025):\n\nJunior Python Developer (0-2 года):\n- Москва: 120-200 тыс. руб\n- СПб: 100-180 тыс. руб\n- Регионы: 80-150 тыс. руб\n\nMiddle Python Developer (2-5 лет):\n- Москва: 200-400 тыс. руб\n- СПб: 180-350 тыс. руб\n- Регионы: 150-300 тыс. руб\n\nSenior Python Developer (5+ лет):\n- Москва: 400-800 тыс. руб\n- СПб: 350-700 тыс. руб\n- Регионы: 300-600 тыс. руб\n\nLead/Architect:\n- Москва: 600-1200+ тыс. руб\n- СПб: 500-1000+ тыс. руб\n- Регионы: 400-800+ тыс. руб\n\nФакторы влияния:\n- Специализация (web, ML, DevOps)\n- Размер компании\n- Опыт с конкретными фреймворками\n- Английский язык\n- Удаленная работа",
+    "category": "salary",
+    "source": "salary_survey_2025"
+  },
+  {
+    "title": "Карьерный путь в Data Science",
+    "content": "Карьерная лестница в Data Science:\n\nJunior Data Scientist (0-2 года):\n- Базовые навыки: Python, SQL, статистика\n- Задачи: анализ данных, простые модели\n- Зарплата: 150-250 тыс. руб\n\nMiddle Data Scientist (2-5 лет):\n- Навыки: ML, глубокое обучение, MLOps\n- Задачи: разработка моделей, A/B тесты\n- Зарплата: 250-500 тыс. руб\n\nSenior Data Scientist (5+ лет):\n- Навыки: архитектура ML систем, лидерство\n- Задачи: стратегия, менторинг, сложные проекты\n- Зарплата: 500-1000+ тыс. руб\n\nСпециализации:\n- ML Engineer: фокус на продакшн системах\n- Research Scientist: фундаментальные исследования\n- Analytics Engineer: инфраструктура данных\n- AI Product Manager: продуктовое видение\n\nНеобходимые навыки:\n- Математика и статистика\n- Программирование (Python, R)\n- Машинное обучение\n- Работа с данными (SQL, Spark)\n- Soft skills (коммуникация, презентации)",
+    "category": "career_development",
+    "source": "data_science_career"
+  },
+  {
+    "title": "Подготовка к системному дизайну",
+    "content": "Как подготовиться к интервью по системному дизайну:\n\nОсновные принципы:\n1. Масштабируемость - система должна расти\n2. Надежность - отказоустойчивость и резервирование\n3. Производительность - быстрый отклик\n4. Безопасность - защита данных\n5. Простота - понятная архитектура\n\nТипичные вопросы:\n- Спроектируйте URL shortener\n- Создайте систему чата\n- Спроектируйте Twitter\n- Создайте систему рекомендаций\n- Спроектируйте Uber\n\nКомпоненты системы:\n- Load Balancer - распределение нагрузки\n- Web Server - обработка запросов\n- Application Server - бизнес-логика\n- Database - хранение данных\n- Cache - кэширование\n- CDN - доставка контента\n- Message Queue - асинхронная обработка\n\nТехнологии:\n- Базы данных: PostgreSQL, MongoDB, Redis\n- Кэширование: Redis, Memcached\n- Очереди: RabbitMQ, Kafka\n- Мониторинг: Prometheus, Grafana\n- Контейнеризация: Docker, Kubernetes",
+    "category": "interview_preparation",
+    "source": "system_design_guide"
+  },
+  {
+    "title": "Тренды в веб-разработке 2025",
+    "content": "Актуальные тренды в веб-разработке на 2025 год:\n\nFrontend тренды:\n- Server Components в React 19\n- Islands Architecture (Astro, Fresh)\n- Web Components и Shadow DOM\n- Progressive Web Apps (PWA)\n- WebAssembly для производительности\n- CSS-in-JS и CSS Modules\n- TypeScript как стандарт\n\nBackend тренды:\n- GraphQL для гибких API\n- gRPC для микросервисов\n- Event-driven архитектура\n- Serverless функции\n- Edge computing\n- API-first подход\n- OpenAPI/Swagger документация\n\nDevOps тренды:\n- GitOps и Infrastructure as Code\n- Kubernetes для оркестрации\n- Service Mesh (Istio, Linkerd)\n- Observability (OpenTelemetry)\n- Security as Code\n- Multi-cloud стратегии\n- Green computing\n\nТехнологии на подъеме:\n- Rust для веб-разработки\n- Deno как альтернатива Node.js\n- Bun для быстрой разработки\n- SvelteKit для простых приложений\n- Remix для full-stack React\n- Next.js 15+ с App Router",
+    "category": "technology",
+    "source": "web_dev_trends_2025"
+  }
+]

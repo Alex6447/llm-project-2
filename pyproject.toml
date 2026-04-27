@@ -1,0 +1,13 @@
+[project]
+name = "llm-project-2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiogram>=3.21.0",
+    "dotenv>=0.9.9",
+    "make>=0.1.6.post2",
+    "pydantic>=2.11.7",
+    "pydantic-settings>=2.10.1",
+]
